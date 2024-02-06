@@ -12,7 +12,7 @@ Hierin vind je ook een klikbare inhoudsopgave waar je doorheen kunt navigeren, o
 
 * [Integreren](https://github.com/OniWithTheHoodie/connect-your-tribe-profile-card/wiki/4.-integratie-%E2%9A%99%EF%B8%8F)
 
-* [Testen](https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/wiki/5.-Testen-%F0%9F%92%BB)
+* [Testen](https://github.com/OniWithTheHoodie/connect-your-tribe-profile-card/wiki/5.-Testen-%F0%9F%92%BB)
 
 ## Navigeer door deze Repository heen.
 
