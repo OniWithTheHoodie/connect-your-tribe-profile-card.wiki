@@ -4,7 +4,7 @@ Hierin vind je ook een klikbare inhoudsopgave waar je doorheen kunt navigeren, o
 
 ## Navigeer door deze wiki heen. 
 
-* [Analyse](https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/wiki/1.-Analyse-%F0%9F%95%B5%F0%9F%8F%BE)
+* [Analyse](https://github.com/OniWithTheHoodie/connect-your-tribe-profile-card/wiki/1.-Analyse-%F0%9F%95%B5%F0%9F%8F%BE)
 
 * [Ontwerp](https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/wiki/2.-Ontwerp-%E2%9C%8D%F0%9F%8F%BB)
 
